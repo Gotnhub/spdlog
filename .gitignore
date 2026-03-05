@@ -44,6 +44,7 @@ build/*
 
 # example  files
 example/*
+!example/business_logger_example.cpp
 !example/example.cpp
 !example/bench.cpp
 !example/utils.h

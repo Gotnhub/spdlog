@@ -347,6 +347,8 @@ inline void critical(const T &msg) {
 #define SPDLOG_CRITICAL(...) (void)0
 #endif
 
+#include "spdlog/business_logger.h"
+
 #ifdef SPDLOG_HEADER_ONLY
 #include "spdlog-inl.h"
 #endif
