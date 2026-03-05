@@ -36,6 +36,7 @@
 #endif
 
 #include "spdlog/sinks/basic_file_sink.h"
+#include "spdlog/sinks/business_rotating_sink.h"
 #include "spdlog/sinks/daily_file_sink.h"
 #include "spdlog/sinks/null_sink.h"
 #include "spdlog/sinks/ostream_sink.h"
